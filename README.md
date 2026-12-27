@@ -4,7 +4,7 @@
 
 # 👋 Hi, I'm Shobhit Raj
 
-### AI/ML Engineer • Generative AI • Revenue Intelligence • Forecasting • Business Analytics
+### GTM Strategist & GTM Manager | AI-Powered Revenue Operations (RevOps) | GTM Engineer
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=1E90FF&center=true&vCenter=true&width=1000&lines=AI%2FML+Engineer;Generative+AI+Builder;Revenue+Intelligence+Specialist;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Forecasting+%26+Predictive+Analytics;RAG+Systems+%7C+Agentic+AI;Turning+Data+Into+Business+Growth" />
