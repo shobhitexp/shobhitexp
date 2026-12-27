@@ -7,213 +7,107 @@
 ### GTM Strategist & GTM Manager | AI-Powered Revenue Operations (RevOps) | GTM Engineer
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=1E90FF&center=true&vCenter=true&width=1000&lines=AI%2FML+Engineer;Generative+AI+Builder;Revenue+Intelligence+Specialist;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Forecasting+%26+Predictive+Analytics;RAG+Systems+%7C+Agentic+AI;Turning+Data+Into+Business+Growth" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=1E90FF&center=true&vCenter=true&width=1000&lines=GTM+Strategy+%26+Commercial+Architecture;AI-Powered+Revenue+Operations+(RevOps);%2418M+Commercial+Scope+%7C+%244M+Attributed+Revenue;Agentic+AI+Workflows+%26+Amazon+Bedrock+RAG;Signal-Based+Pipeline+%26+Deal+Scoring;HubSpot+%7C+Clay+%7C+n8n+%7C+Python+%7C+SQL" />
 </p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/shobhit-raj-b43136213"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:shobhitraj4757@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/shobhitexp"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+📍 **Bengaluru, India** | 🌍 **Open to Global Relocation** *(Visa & Work Permit Sponsorship Required)* | 📅 **Available January 2027**
 
 </div>
 
 ---
 
-# 🚀 About Me
+## 🚀 About Me
 
-I'm an AI/ML Engineer passionate about building intelligent systems that solve real-world business problems.
+High-velocity **Go-to-Market (GTM) Strategist, GTM Manager, and AI-Powered Revenue Operations (RevOps) leader** with **3.6+ years of B2B SaaS experience** building commercial architecture, signal-based pipeline engines, and production AI/LLM workflows across an **$18M commercial scope**.
 
-My work focuses on:
+I operate like a systems thinker—partnering directly with **CEO/C-suite executives**, owning **3 annual operating planning (AOP) cycles**, driving **$4M in attributed incremental revenue**, and deploying agentic AI workflows (**Amazon Bedrock RAG, Random Forest/XGBoost deal scoring**) that cut manual review time by **91%** and achieve **94%–97% accuracy**.
 
-- 🤖 Machine Learning
-- 🧠 Deep Learning
-- 💬 Natural Language Processing
-- ⚡ Generative AI
-- 📈 Revenue Forecasting
-- 🎯 Lead Scoring
-- 📊 Business Intelligence
-- ☁️ AWS & Cloud Solutions
-- 🔍 Advanced Analytics
-- 🚀 MLOps
-
-I enjoy building solutions that transform raw data into actionable business insights.
+I specialize in uniting **market segmentation, ICP definition, and pilot-to-contract execution** with modern GTM automation (**Clay, Apollo, Zapier, Make, n8n**) and **human-in-the-loop (HITL) AI governance** to scale revenue without linear headcount growth.
 
 ---
 
-# 🏆 Flagship Repository
+## 📊 Key Impact Highlights
 
-## 🚀 AI Engineer Roadmap Repository
-
-### 📚 Python-Stastics-ML-NLP-DL-AI
-
-🔗 Repository:
-
-Data Science - https://github.com/shobhitexp/Data-Science-to-GenAI
-
-Complete learning roadmap covering:
-
-✅ Python
-
-✅ Statistics
-
-✅ Machine Learning
-
-✅ Deep Learning
-
-✅ Natural Language Processing
-
-✅ Computer Vision
-
-✅ Generative AI
-
-✅ MLOps
-
-✅ Docker
-
-✅ Production Projects
-
-✅ Interview Preparation
+| Metric | Impact |
+| :--- | :--- |
+| **Commercial Scope** | **$18M** — GTM strategy, commercial operating reviews & KPI governance with CEO-level leadership |
+| **Incremental Revenue** | **$4M** attributed via end-to-end multi-channel funnel & campaign attribution modeling |
+| **Pipeline Velocity** | **91% faster** manual pipeline reviews (3 hrs → ~15 min) on 400–450 daily CRM opportunities |
+| **Model & Forecast Accuracy** | **94%** deal-scoring accuracy (Random Forest) & **~97%** automated revenue forecast accuracy |
+| **CRM Adoption** | **2× lift** in HubSpot daily active users (20–30 → 58–60 DAU) |
+| **Operational Speed** | **80% faster** business review cadences (~6 months → 30–35 days) & **1–2 hr** invoicing turnaround |
+| **Cross-Functional Scale** | Led GTM execution across **5 commercial teams & ~40 stakeholders** |
 
 ---
 
-# 💼 Featured Projects
+## 🛠️ Core Competencies & Tech Stack
 
-### 🚀 AI Engineer Roadmap
+* **Strategy & Market Ownership:** Go-to-Market (GTM) Strategy • Market & Account Segmentation • Ideal Customer Profile (ICP) • Buyer Personas • Commercial Architecture • Pricing Strategy • Pilot Design • Operational Playbooks & SOPs
+* **Pipeline, Demand & Signal-Based Selling:** Signal Strategy • Buying Intent (Bombora, 6sense, G2) • Lead Scoring & Routing • Lead Nurturing • Demand Generation • ABM • MQL-to-SQL Conversion • Outbound Sequencing • Attribution Modeling
+* **Applied AI, Agents & Automation:** AI Agents & Agentic Workflows • Amazon Bedrock (AWS) • RAG Systems • Prompt Engineering • Waterfall Enrichment • Webhook Automation • Human-in-the-Loop (HITL) • AI Output Validation • Open-Weight LLM Evaluation (NVIDIA Nemotron 3 Ultra)
+* **Commercial Execution & Analytics:** ROI / Business Case Modeling • Pilot-to-Contract Conversion • Win/Loss Analysis • Account Expansion • Renewal & Churn Monitoring • A/B Testing • Cohort Analysis • KPI Governance • OPEX Analysis
 
-Comprehensive AI learning repository from Python to Production AI.
-
----
-
-### 🎾 Tennis Winner Prediction
-
-Machine Learning model for predicting tennis match outcomes.
-
----
-
-### 🧪 A/B Testing Framework
-
-Statistical experimentation and business optimization.
-
----
-
-### 📈 Pharmaceutical Sales Analytics
-
-Interactive Power BI dashboard for business insights.
+**Modern GTM & Data Stack:**
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
+![Clay](https://img.shields.io/badge/Clay-000000?style=flat-square)
+![Apollo](https://img.shields.io/badge/Apollo-EBF212?style=flat-square&logoColor=black)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
 ---
 
-### 🤖 Diabetes Prediction System
+## 💼 Experience Snapshot
 
-End-to-end machine learning healthcare project.
+### **Senior Executive – Revenue Operational Analyst (GTM Strategy & AI Enablement)**
+**Xoxoday** | *Sep 2023 – Present | Bengaluru, India*
+* Partner directly with CEO-level leadership on GTM strategy, pricing prioritization, and KPI governance across an **$18M commercial scope**.
+* Orchestrated execution across **5 commercial teams (~40 stakeholders)** without direct authority, owning analytical execution for **3 annual operating planning (AOP) cycles**.
+* Built a **Random Forest deal-scoring engine (94% accuracy)** using Bombora, 6sense, and G2 intent signals across **400–450 daily CRM deals**, cutting review time by **91%**.
+* Delivered automated forecasting pipelines (**~97% accuracy**) and C-suite Power BI/SQL dashboards, accelerating leadership reporting cycles by **40%**.
+* Standardized **HubSpot CRM** architecture and waterfall enrichment (**Clay, Zapier, Make, n8n**), driving a **2× lift in daily active users**.
+* Architected **Amazon Bedrock RAG** applications to automate knowledge retrieval, QBR prep, win/loss synthesis, and executive decision support.
 
----
-
-# 🛠️ Tech Stack
-
-## Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
----
-
-## Machine Learning & AI
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge)
+*Earlier Experience:* **Data Science Intern** at CodSoft *(Apr – Aug 2023)* • **Data Analyst Intern** at KPMG *(Mar – May 2023)*
 
 ---
 
-## Data Science
+## 🤖 Selected AI & GTM Engineering Projects
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+### **RevOps AI Assistant & Governance Framework**
+*Tech: Claude, HubSpot CRM, Power BI, Excel*
+* Designed agentic workflow rules and prompt guardrails to cut LLM token costs via filtered CRM reads, code-based bulk-export processing, and exception-only executive reporting.
+* Built **human-in-the-loop (HITL)** and AI output validation controls—enforcing zero hallucinated values, dated source citations, and mandatory human approval gates before any HubSpot CRM write operations.
+* Documented reusable SOPs, scoring logic, and system rules so commercial teams can scale AI-assisted operations without single-person dependency.
 
----
-
-## Analytics & BI
-
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi)
-
----
-
-## Cloud & DevOps
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions)
+### **📚 Data Science to GenAI Roadmap**
+🔗 [github.com/shobhitexp/Data-Science-to-GenAI](https://github.com/shobhitexp/Data-Science-to-GenAI)
+* End-to-end learning and implementation roadmap covering **Python, Statistics, Machine Learning, Deep Learning, NLP, and Generative AI**.
 
 ---
 
-# 📊 GitHub Analytics
+## 🏆 Awards, Education & Certifications
 
-<p align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=shobhitexp&show_icons=true&theme=tokyonight"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shobhitexp&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shobhitexp&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🌱 Currently Learning
-
-- Agentic AI
-- Multi-Agent Systems
-- RAG Pipelines
-- LangGraph
-- AI Product Development
-- Advanced MLOps
-
----
-
-# 🎯 2026 Goals
-
-- Build Production AI Systems
-- Launch AI Products
-- Contribute to Open Source
-- Master Agentic AI
-- Develop Revenue Intelligence Platforms
-
----
-
-# 📈 Career Interests
-
-- AI Engineer
-- Machine Learning Engineer
-- Generative AI Engineer
-- Data Scientist
-- Revenue Intelligence Analyst
-- MLOps Engineer
-
----
-
-# 🤝 Connect With Me
-
-📍 Bengaluru, India
-
-💼 LinkedIn
-
-www.linkedin.com/in/shobhitraj-b43136213
-
-📧 Email
-
-shobhitraj4757@gmail.com
-
----
-
-# 💡 Favorite Quote
-
-> "Data explains the past. Analytics reveals the present. AI creates the future."
+* **Awards:** AI Mover Award (2026) • Circle of Excellence Award (2024, 2025) • Best Intern Award (2023)
+* **Education:** **MCA – Data Analytics**, Jain University *(2022–2024 | CGPA: 9.4/10)* • **BCA** *(2018–2021)*
+* **Certifications:** Building and Deploying Deep Learning Applications with TensorFlow • Data Science Foundations
 
 ---
 
 <div align="center">
-
-### ⭐ If you like my work, consider starring my repositories ⭐
-
+  <b>Let's connect and build scalable, AI-powered revenue engines!</b><br/>
+  📧 <a href="mailto:shobhitraj4757@gmail.com">shobhitraj4757@gmail.com</a> | 📱 +91 6206 893845 | 💼 <a href="https://linkedin.com/in/shobhit-raj-b43136213">LinkedIn</a>
 </div>
+```[cite: 1]
